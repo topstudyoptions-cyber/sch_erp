@@ -1,0 +1,120 @@
+TO: lakshmi@student.com
+SUBJECT: Fee Payment Submitted for Review
+DATE: 2026-05-05 08:11:08
+MESSAGE:
+Dear Lakshmi Prasad,
+
+Your payment of ₹500.00 with Transaction ID 65232341244234 has been successfully submitted for review. You will be notified once the Registrar verifies the transaction.
+
+Regards,
+School Accounts Team
+--------------------------------------------------------------------------------
+
+TO: lakshmi@student.com
+SUBJECT: Fee Payment Submitted for Review
+DATE: 2026-05-05 08:13:11
+MESSAGE:
+Dear Lakshmi Prasad,
+
+Your payment of ₹500.00 with Transaction ID 6546768767 has been successfully submitted for review. You will be notified once the Registrar verifies the transaction.
+
+Regards,
+School Accounts Team
+--------------------------------------------------------------------------------
+
+TO: deepak@student.com
+SUBJECT: Fee Payment Submitted for Review
+DATE: 2026-05-05 08:17:08
+MESSAGE:
+Dear Deepak Banerjee,
+
+Your payment of ₹1,100.00 with Transaction ID 4564546532 has been successfully submitted for review. You will be notified once the Registrar verifies the transaction.
+
+Regards,
+School Accounts Team
+--------------------------------------------------------------------------------
+
+TO: deepak@student.com
+SUBJECT: Fee Payment Submitted for Review
+DATE: 2026-05-05 08:17:18
+MESSAGE:
+Dear Deepak Banerjee,
+
+Your payment of ₹21,000.00 with Transaction ID 4676689 has been successfully submitted for review. You will be notified once the Registrar verifies the transaction.
+
+Regards,
+School Accounts Team
+--------------------------------------------------------------------------------
+
+TO: lakshmi@student.com
+SUBJECT: Fee Payment Submitted for Review
+DATE: 2026-05-05 11:12:36
+MESSAGE:
+Dear Lakshmi Prasad,
+
+Your payment of ₹600.00 with Transaction ID 6877576436 has been successfully submitted for review. You will be notified once the Registrar verifies the transaction.
+
+Regards,
+School Accounts Team
+--------------------------------------------------------------------------------
+
+TO: amit@student.com
+SUBJECT: Fee Payment Submitted for Review
+DATE: 2026-05-09 07:27:39
+MESSAGE:
+Dear Amit Kumar,
+
+Your payment of ₹500.00 with Transaction ID 78878908987 has been successfully submitted for review. You will be notified once the Registrar verifies the transaction.
+
+Regards,
+School Accounts Team
+--------------------------------------------------------------------------------
+
+TO: amit@student.com
+SUBJECT: Fee Payment Submitted for Review
+DATE: 2026-05-09 07:36:13
+MESSAGE:
+Dear Amit Kumar,
+
+Your payment of ₹300.00 with Transaction ID 56789787676 has been successfully submitted for review. You will be notified once the Registrar verifies the transaction.
+
+Regards,
+School Accounts Team
+--------------------------------------------------------------------------------
+
+TO: amit@student.com
+SUBJECT: Fee Payment Submitted for Review
+DATE: 2026-05-09 07:36:32
+MESSAGE:
+Dear Amit Kumar,
+
+Your payment of ₹15,000.00 with Transaction ID 8976534213457 has been successfully submitted for review. You will be notified once the Registrar verifies the transaction.
+
+Regards,
+School Accounts Team
+--------------------------------------------------------------------------------
+
+TO: anita@student.com
+SUBJECT: Fee Payment Submitted for Review
+DATE: 2026-05-20 13:11:50
+MESSAGE:
+Dear Anita Desai,
+
+Your payment of ₹800.00 with Transaction ID 798079654322 has been successfully submitted for review. You will be notified once the Registrar verifies the transaction.
+
+Regards,
+School Accounts Team
+--------------------------------------------------------------------------------
+
+TO: anita@student.com
+SUBJECT: Fee Payment Submitted for Review
+DATE: 2026-05-20 13:28:23
+MESSAGE:
+Dear Anita Desai,
+
+Your payment of ₹18,000.00 with Transaction ID 5678689 has been successfully submitted for review. You will be notified once the Registrar verifies the transaction.
+
+Regards,
+School Accounts Team
+--------------------------------------------------------------------------------
+

@@ -1,0 +1,119 @@
+TO: lakshmi@student.com
+SUBJECT: Fee Payment Rejected
+DATE: 2026-05-05 08:11:58
+MESSAGE:
+Dear Lakshmi Prasad,
+
+Your payment of ₹500.00 for Library Fee (UTR: 65232341244234) has been rejected.
+Reason: 
+
+Please resubmit with correct details.
+
+Regards,
+Accounts Department
+--------------------------------------------------------------------------------
+
+TO: lakshmi@student.com
+SUBJECT: Fee Payment Approved
+DATE: 2026-05-05 09:05:09
+MESSAGE:
+Dear Lakshmi Prasad,
+
+Your payment of ₹500.00 for Library Fee (UTR: 6546768767) has been approved.
+Receipt Number: REC-3CFABD4A
+
+Regards,
+Accounts Department
+--------------------------------------------------------------------------------
+
+TO: deepak@student.com
+SUBJECT: Fee Payment Approved
+DATE: 2026-05-05 09:05:11
+MESSAGE:
+Dear Deepak Banerjee,
+
+Your payment of ₹1,100.00 for Examination Fee (UTR: 4564546532) has been approved.
+Receipt Number: REC-3D731BA4
+
+Regards,
+Accounts Department
+--------------------------------------------------------------------------------
+
+TO: deepak@student.com
+SUBJECT: Fee Payment Approved
+DATE: 2026-05-05 09:05:18
+MESSAGE:
+Dear Deepak Banerjee,
+
+Your payment of ₹21,000.00 for Tuition Fee (UTR: 4676689) has been approved.
+Receipt Number: REC-C00D9480
+
+Regards,
+Accounts Department
+--------------------------------------------------------------------------------
+
+TO: lakshmi@student.com
+SUBJECT: Fee Payment Approved
+DATE: 2026-05-05 11:12:43
+MESSAGE:
+Dear Lakshmi Prasad,
+
+Your payment of ₹600.00 for Examination Fee (UTR: 6877576436) has been approved.
+Receipt Number: REC-D380753D
+
+Regards,
+Accounts Department
+--------------------------------------------------------------------------------
+
+TO: amit@student.com
+SUBJECT: Fee Payment Approved
+DATE: 2026-05-09 07:28:04
+MESSAGE:
+Dear Amit Kumar,
+
+Your payment of ₹500.00 for Examination Fee (UTR: 78878908987) has been approved.
+Receipt Number: REC-71BE7D3A
+
+Regards,
+Accounts Department
+--------------------------------------------------------------------------------
+
+TO: amit@student.com
+SUBJECT: Fee Payment Approved
+DATE: 2026-05-09 07:36:49
+MESSAGE:
+Dear Amit Kumar,
+
+Your payment of ₹300.00 for Library Fee (UTR: 56789787676) has been approved.
+Receipt Number: REC-F6C14D0C
+
+Regards,
+Accounts Department
+--------------------------------------------------------------------------------
+
+TO: amit@student.com
+SUBJECT: Fee Payment Approved
+DATE: 2026-05-09 07:36:51
+MESSAGE:
+Dear Amit Kumar,
+
+Your payment of ₹15,000.00 for Tuition Fee (UTR: 8976534213457) has been approved.
+Receipt Number: REC-73BDFF01
+
+Regards,
+Accounts Department
+--------------------------------------------------------------------------------
+
+TO: anita@student.com
+SUBJECT: Fee Payment Approved
+DATE: 2026-05-20 13:28:55
+MESSAGE:
+Dear Anita Desai,
+
+Your payment of ₹18,000.00 for Tuition Fee (UTR: 5678689) has been approved.
+Receipt Number: REC-2C236C42
+
+Regards,
+Accounts Department
+--------------------------------------------------------------------------------
+
